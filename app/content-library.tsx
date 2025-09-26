@@ -24,6 +24,7 @@ import {
 } from 'lucide-react-native';
 import Card from '@/components/ui/Card';
 import Button from '@/components/ui/Button';
+import { useRouter } from "expo-router";
 
 interface Content {
   id: string;
@@ -40,6 +41,7 @@ interface Content {
   description: string;
   tags: string[];
 }
+const router = useRouter();
 
 const mockContent: Content[] = [
   {
@@ -343,12 +345,13 @@ export default function ContentLibraryScreen() {
 
       <View style={styles.fab}>
         <Button
-          title="Add Content"
-          onPress={() => console.log('Add new content')}
-          variant="success"
-          icon={Plus}
-          testId="add-content-btn"
+        title="Add Content"
+        onPress={() => router.push("/add-content")}
+        variant="success"
+        icon={Plus}
+        testId="add-content-btn"
         />
+
       </View>
     </SafeAreaView>
   );

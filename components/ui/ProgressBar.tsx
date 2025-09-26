@@ -10,7 +10,7 @@ interface ProgressBarProps {
 
 export default function ProgressBar({
   progress,
-  height = 8,
+  height = 4,
   backgroundColor = '#E5E7EB',
   progressColor = '#10B981',
 }: ProgressBarProps) {
